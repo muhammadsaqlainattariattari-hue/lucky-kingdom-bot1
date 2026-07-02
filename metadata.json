@@ -1,0 +1,6 @@
+{
+  "name": "Lucky Kingdom Bot",
+  "description": "Lucky Kingdom Telegram Game Bot in Python (aiogram) with SQLite, plus an interactive in-browser mock-Telegram client and developer sandbox to test the bot's features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
